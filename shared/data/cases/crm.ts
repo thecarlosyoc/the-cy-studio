@@ -223,24 +223,28 @@ export const crmCase: CaseStudy = {
           name: L('Ingreso de DPI', 'National ID entry'),
           decision: L('Empezar por el DPI', 'Start with the ID'),
           text: L('El sistema sabe al instante si la persona ya es cliente y abre su vista 360 en vez de duplicarla.', 'The system knows at once whether the person is already a client and opens their 360 view instead of a duplicate.'),
+          instead: L('empezar por nombre y teléfono, como en papel o Excel, donde se duplicaban clientes.', 'starting with name and phone, as on paper or Excel, where clients got duplicated.'),
           images: [box(screen('lead-dpi', L('Registro de clientes: el asesor ingresa el DPI para continuar', 'Client registration: the advisor enters the national ID to continue'), 1680, 1120), 80, 100)],
         },
         {
           name: L('Formulario único', 'Single form'),
           decision: L('Todo en un formulario', 'Everything in one form'),
           text: L('Teléfono, correo, cómo conoció a la financiera y entrega de volante, en una sola pantalla.', 'Phone, e-mail, how they heard of the lender and flyer delivery, on one screen.'),
+          instead: L('repartir los datos en varias pantallas o sistemas.', 'spreading the data across several screens or systems.'),
           images: [box(screen('lead-perfil', L('Formulario único: datos personales, contacto y cómo conoció a la financiera', 'Single form: personal details, contact and how they heard of the lender'), 2336, 1648), 100, 100)],
         },
         {
           name: L('Productos y prospecto', 'Products and prospect'),
           decision: L('Cotizar sin salir del catálogo', 'Quote without leaving the catalog'),
           text: L('Un filtro de rango, y el monto y el plazo se cotizan sobre la misma lista de productos.', 'A range filter, and the amount and term are quoted on the product list itself.'),
+          instead: L('cotizar en una pantalla aparte, fuera del catálogo.', 'quoting on a separate screen, away from the catalog.'),
           images: [box(screen('lead-modal', L('Producto escogido con el monto y el plazo a cotizar, bajo el filtro de rango', 'Chosen product with the amount and term to quote, under the range filter'), 2336, 1400), 100, 100)],
         },
         {
           name: L('Agenda y cliente nuevo', 'Agenda and new client'),
           decision: L('Ningún prospecto sin seguimiento', 'No prospect without a follow-up'),
           text: L('Agenda y notas antes de cerrar; después pasaron al menú lateral para abrirlas desde cualquier pantalla.', 'Agenda and notes before closing; later they moved to the side menu, one click away from any screen.'),
+          instead: L('agendar el seguimiento después, fuera del flujo de atención.', 'scheduling the follow-up later, outside the service flow.'),
           images: [
             box(screen('lead-agenda', L('Agenda y notas para programar el siguiente contacto', 'Agenda and notes to schedule the next contact'), 1984, 928), 62, 100),
             box(screen('lead-cliente-nuevo', L('Resumen del prospecto con la razón de interés y el producto cotizado', 'Prospect summary with the reason for the visit and the quoted product'), 1142, 1632), 30, 90),
