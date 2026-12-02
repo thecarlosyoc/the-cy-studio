@@ -51,7 +51,8 @@ const pad = (i: number) => String(i + 1).padStart(2, '0')
             :class="stepOf(active) === i ? 'opacity-100' : 'pointer-events-none opacity-0'"
             :aria-hidden="stepOf(active) !== i"
           >
-            <strong class="font-display font-bold text-ink">{{ s.decision[lang] }}.</strong>{{ ' ' }}<span class="text-ink-soft">{{ s.text[lang] }}</span>
+            <strong class="font-display font-bold text-ink">{{ s.decision[lang] }}.</strong>{{ ' ' }}<span class="text-ink-soft">{{ s.text[lang] }}</span>{{ ' ' }}
+            <span v-if="s.instead" class="mt-1 block text-base text-ink-soft"><span class="font-mono text-[11px] uppercase tracking-[.16em]">{{ t('caseInstead') }}</span>{{ ' ' }}{{ s.instead[lang] }}</span>
           </p>
         </div>
 
@@ -77,6 +78,7 @@ const pad = (i: number) => String(i + 1).padStart(2, '0')
             <p class="font-mono text-[11px] uppercase tracking-[.16em] text-cobalt">{{ pad(i) }} · {{ s.name[lang] }}</p>
             <h3 class="mt-2 font-display text-2xl font-bold text-ink">{{ s.decision[lang] }}</h3>
             <p class="mt-2 text-base text-ink-soft">{{ s.text[lang] }}</p>
+            <p v-if="s.instead" class="mt-1 text-base text-ink-soft"><span class="font-mono text-[11px] uppercase tracking-[.16em]">{{ t('caseInstead') }}</span>{{ ' ' }}{{ s.instead[lang] }}</p>
             <div class="mt-4 space-y-3">
               <template v-if="i === 0 && scene.table">
                 <CaseWide :img="scene.table.cards" />
