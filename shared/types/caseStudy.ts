@@ -106,7 +106,8 @@ export interface DecisionsScene {
   tag: L
   title: L
   table?: DecisionsTable
-  steps: { name: L; decision: L; text: L; images: SceneImage[] }[]
+  // `instead`: the option that was considered and discarded, with why. Only facts Carlos confirmed.
+  steps: { name: L; decision: L; text: L; instead?: L; images: SceneImage[] }[]
 }
 
 export interface DecisionsTable {
