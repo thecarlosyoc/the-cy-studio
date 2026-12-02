@@ -44,7 +44,7 @@ const h2Class = 'font-display font-bold text-[28px] md:text-[40px] leading-tight
           <h1 class="mt-3 font-display font-bold text-[36px] md:text-[56px] leading-[1.05] text-ink">{{ t('mbTitle') }}</h1>
           <p class="mt-3 md:mt-5 text-ink-soft text-base md:text-lg">{{ t('mbSub') }}</p>
           <div class="mt-5 flex flex-col sm:flex-row gap-2">
-            <CoreControl variant="solid" :to="whatsappHref" target="_blank" rel="noopener" @click="onWhatsapp('hero')">
+            <CoreControl variant="accent" :to="whatsappHref" target="_blank" rel="noopener" @click="onWhatsapp('hero')">
               {{ t('mbCtaPrimary') }}
             </CoreControl>
             <CoreControl variant="soft" to="#demo">{{ t('mbCtaSecondary') }}</CoreControl>
@@ -99,7 +99,7 @@ const h2Class = 'font-display font-bold text-[28px] md:text-[40px] leading-tight
       <section class="mt-20 md:mt-28 rounded-3xl border border-ink/15 p-8 md:p-12 text-center">
         <h2 :class="h2Class">{{ t('mbFinalTitle') }}</h2>
         <div class="mt-6 flex justify-center">
-          <CoreControl variant="solid" :to="whatsappHref" target="_blank" rel="noopener" @click="onWhatsapp('final')">
+          <CoreControl variant="accent" :to="whatsappHref" target="_blank" rel="noopener" @click="onWhatsapp('final')">
             {{ t('mbCtaPrimary') }}
           </CoreControl>
         </div>

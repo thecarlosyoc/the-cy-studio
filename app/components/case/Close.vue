@@ -23,7 +23,7 @@ const t = useT()
       </li>
     </ol>
 
-    <CoreControl v-if="demoUrl" :to="demoUrl" target="_blank" rel="noopener" variant="solid" class="mt-8" :aria-label="t('viewDemo')">
+    <CoreControl v-if="demoUrl" :to="demoUrl" target="_blank" rel="noopener" variant="soft" class="mt-8" :aria-label="t('viewDemo')">
       <CoreSwapLabel :text="t('viewDemo')" icon-position="end">
         <template #icon>
           <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">

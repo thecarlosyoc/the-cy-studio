@@ -61,7 +61,7 @@ const emit = defineEmits<{ confirm: []; cancel: [] }>()
         <DialogDescription class="mt-2 text-ink-soft">{{ message }}</DialogDescription>
         <div class="mt-6 flex justify-end gap-3">
           <CoreControl variant="soft" @click="emit('cancel')">{{ cancelLabel ?? 'Cancelar' }}</CoreControl>
-          <CoreControl variant="solid" @click="emit('confirm')">{{ confirmLabel ?? 'Confirmar' }}</CoreControl>
+          <CoreControl variant="accent" @click="emit('confirm')">{{ confirmLabel ?? 'Confirmar' }}</CoreControl>
         </div>
       </DialogContent>
     </DialogPortal>

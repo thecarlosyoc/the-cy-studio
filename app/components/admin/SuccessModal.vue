@@ -17,7 +17,7 @@ const emit = defineEmits<{ close: [] }>()
           <path class="success-check" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M14 27l7 7 17-17" />
         </svg>
         <p class="mt-4 text-ink font-medium">{{ message }}</p>
-        <CoreControl variant="solid" class="mt-6" @click="emit('close')">Continuar</CoreControl>
+        <CoreControl variant="accent" class="mt-6" @click="emit('close')">Continuar</CoreControl>
       </div>
     </div>
   </Teleport>

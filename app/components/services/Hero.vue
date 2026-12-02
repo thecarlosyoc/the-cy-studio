@@ -26,7 +26,7 @@ const facts = computed(() => [
       </h1>
       <p class="mt-5 max-w-[720px] text-lg text-ink-soft md:text-xl">{{ t('servicesHeroLine') }}</p>
       <div class="mt-8">
-        <CoreControl variant="solid" to="/quote">{{ t('quoteCta') }}</CoreControl>
+        <CoreControl variant="accent" to="/quote">{{ t('quoteCta') }}</CoreControl>
       </div>
     </CoreReveal>
     <ul class="mt-12 grid grid-cols-2 gap-x-6 gap-y-8 md:mt-16 md:grid-cols-4">

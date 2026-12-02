@@ -67,7 +67,7 @@ async function handleSubmit() {
 
       <p v-if="errorMessage" class="text-sm text-red-700">{{ errorMessage }}</p>
 
-      <CoreControl :variant="isDirty ? 'solid' : 'soft'" :disabled="!isDirty || saving" @click="handleSubmit">
+      <CoreControl :variant="isDirty ? 'accent' : 'soft'" :disabled="!isDirty || saving" @click="handleSubmit">
         {{ saving ? 'Guardando…' : 'Guardar cambios' }}
       </CoreControl>
     </form>
