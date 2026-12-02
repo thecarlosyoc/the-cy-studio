@@ -316,7 +316,7 @@ const tagClass = 'font-mono text-[11px] uppercase tracking-[.16em] text-ink-soft
 
             <div class="mt-10 flex flex-wrap items-center gap-3">
               <CoreControl
-                variant="solid"
+                variant="accent"
                 :to="whatsappHref"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -476,7 +476,7 @@ const tagClass = 'font-mono text-[11px] uppercase tracking-[.16em] text-ink-soft
               {{ selected.length ? t('quoteSelectedCount').replace('{n}', String(selected.length)) : t('quotePickOne') }}
             </span>
             <CoreControl
-              variant="solid"
+              variant="accent"
               type="submit"
               form="quote-form"
               class="ml-auto disabled:opacity-40"

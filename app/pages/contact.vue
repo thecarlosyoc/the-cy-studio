@@ -154,7 +154,7 @@ async function handleSubmit() {
 
             <CoreControl
               type="submit"
-              variant="solid"
+              variant="accent"
               :disabled="sending"
               class="w-full text-center"
             >

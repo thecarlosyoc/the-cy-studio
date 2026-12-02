@@ -166,7 +166,7 @@ async function handleSubmit() {
 
         <p v-if="errorMessage" class="text-sm text-red-700">{{ errorMessage }}</p>
 
-        <CoreControl variant="solid" @click="handleSubmit">{{ saving ? 'Guardando…' : 'Crear proyecto' }}</CoreControl>
+        <CoreControl variant="accent" @click="handleSubmit">{{ saving ? 'Guardando…' : 'Crear proyecto' }}</CoreControl>
       </form>
 
       <AdminWorkPreview :item="form" />

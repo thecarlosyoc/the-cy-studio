@@ -100,7 +100,7 @@ async function handleLogin() {
 
         <p v-if="errorMessage" role="alert" class="text-sm text-red-700">{{ errorMessage }}</p>
 
-        <CoreControl type="submit" variant="solid" :disabled="loading" :aria-busy="loading" class="w-full text-center">
+        <CoreControl type="submit" variant="accent" :disabled="loading" :aria-busy="loading" class="w-full text-center">
           {{ loading ? 'Entrando…' : 'Entrar' }}
         </CoreControl>
       </form>
