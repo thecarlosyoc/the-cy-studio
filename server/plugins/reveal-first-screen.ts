@@ -5,7 +5,11 @@
 // away, so the fade starts at first paint instead of after hydration. Reading the rect first makes
 // the browser style the hidden state, so the 0.8 s transition still plays. Vue keeps the extra
 // class when it hydrates (static class), and CoreReveal's observer only adds it again.
-const script = `<script>(function(){var h=innerHeight;document.querySelectorAll('.core-reveal').forEach(function(e){var r=e.getBoundingClientRect();if(r.top<h&&r.bottom>0)e.classList.add('is-visible')})})()</script>`
+// Every reveal below the first screen gets `data-reveal-below`, which drops it from opacity 0.01 to 0:
+// accessibility checkers (Lighthouse, axe) skip opacity 0 but read 0.01 as text with 1.01:1
+// contrast. The 0.01 is only needed on the first screen, for the LCP (see CoreReveal). An attribute,
+// not a class: Vue's dev hydration check compares the whole class string, not unknown attributes.
+const script = `<script>(function(){var h=innerHeight;document.querySelectorAll('.core-reveal').forEach(function(e){var r=e.getBoundingClientRect();if(r.top<h&&r.bottom>0)e.classList.add('is-visible');else e.setAttribute('data-reveal-below','')})})()</script>`
 
 export default defineNitroPlugin((nitro) => {
   nitro.hooks.hook('render:html', (html) => {

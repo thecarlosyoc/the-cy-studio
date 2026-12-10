@@ -72,7 +72,7 @@ onUnmounted(() => {
         format="avif,webp"
         sizes="sm:100vw md:100vw lg:100vw xl:100vw xxl:100vw 2xl:100vw"
         densities="1x"
-        preload
+        :preload="{ fetchPriority: 'high' }"
         :img-attrs="{ class: 'hero-img', fetchpriority: 'high' }"
       />
     </div>
