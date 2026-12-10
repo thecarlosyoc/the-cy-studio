@@ -50,6 +50,13 @@ onUnmounted(() => observer?.disconnect())
   transform: translateY(20px);
   transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
+/* Below the first screen the LCP trick is not needed: opacity 0, so accessibility checkers skip
+   the hidden text instead of failing its contrast (server/plugins/reveal-first-screen.ts). No
+   transition into this state (it is set after the first style pass); the fade in still plays. */
+.core-reveal[data-reveal-below]:not(.is-visible) {
+  opacity: 0;
+  transition: none;
+}
 .core-reveal.is-visible {
   opacity: 1;
   transform: none;
